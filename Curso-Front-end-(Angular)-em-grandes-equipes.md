@@ -1,4 +1,4 @@
-#Get started this course is required this instalations and requisites minimals
+# Get started this course is required this instalations and requisites minimals
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Node.JS](https://nodejs.org/en/download/) (Give preferences in even versions)
