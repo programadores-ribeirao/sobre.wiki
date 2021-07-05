@@ -2,6 +2,7 @@
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Node.JS](https://nodejs.org/en/download/) (Give preferences in even versions)
+- Angular (latest version)
 - [Git](https://git-scm.com/downloads)
 - [SourceTree](https://www.sourcetreeapp.com/)
 - [WinMerge](https://winmerge.org/downloads/?lang=pt_br)
